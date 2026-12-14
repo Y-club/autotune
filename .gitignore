@@ -1,0 +1,30 @@
+# 模型与权重（体积大，不进仓库）
+models/
+checkpoints/
+wheels/
+
+# 虚拟环境
+.venv/
+
+# 第三方二进制（ffmpeg）与离线安装包
+third_party/
+*.zip
+
+# 音频/视频素材与处理结果
+output/
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+!docs/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 系统
+Thumbs.db
+.DS_Store
